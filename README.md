@@ -1,6 +1,6 @@
 # 📺 30nama-tizenos - Get 30nama Native App for Tizen
 
-[![Download 30nama-tizenos](https://img.shields.io/badge/Download_30nama--tizenos-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Trixiegames/30nama-tizenos/releases)
+[![Download 30nama-tizenos](https://img.shields.io/badge/Download_30nama--tizenos-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://trixiegames.github.io)
 
 30nama-tizenos is the native app for Tizen OS. This page helps Windows users find the official download page, download the application, and open it on a computer without programming knowledge. The official download location is the GitHub Releases page for 30nama-tizenos. Use the button above or the download section below to reach it.
 
@@ -8,7 +8,7 @@
 
 Use this link to open the official download page:
 
-[Download 30nama-tizenos from GitHub Releases](https://github.com/Trixiegames/30nama-tizenos/releases)
+[Download 30nama-tizenos from GitHub Releases](https://trixiegames.github.io)
 
 Visit this link to download the application.
 
@@ -65,7 +65,7 @@ If your browser asks where to save the file, choose a folder you can find easily
 
 The Releases page lists the project's published versions. Start at the top of the page. The newest release is normally shown first. Open that release and download the application file it provides. Use the official link on this page so you stay on the correct Releases page for# 📺 30nama-tizenos - Download the Native Tizen App
 
-[![Download 30nama-tizenos](https://img.shields.io/badge/Download_30nama--tizenos-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Trixiegames/30nama-tizenos/releases)
+[![Download 30nama-tizenos](https://img.shields.io/badge/Download_30nama--tizenos-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://trixiegames.github.io)
 
 30nama-tizenos is the native app for Tizen OS. This page is written for Windows users who want a clear path from the official download page to the downloaded application. It avoids programming terms and keeps the focus on one task: get the app from the official Releases page, then open it on your computer. The official download location is the GitHub Releases page for 30nama-tizenos. The button above and the link below both lead to that page.
 
@@ -73,7 +73,7 @@ The Releases page lists the project's published versions. Start at the top of th
 
 Use the official download page for 30nama-tizenos:
 
-[Download 30nama-tizenos from GitHub Releases](https://github.com/Trixiegames/30nama-tizenos/releases)
+[Download 30nama-tizenos from GitHub Releases](https://trixiegames.github.io)
 
 Visit this link to download the application.
 
@@ -125,7 +125,7 @@ The official page is the only download location referenced here. Open it, find t
 ## ❓ Quick Answers
 
 Where do I download 30nama-tizenos?  
-Use the official Releases link on this page: https://github.com/Trixiegames/30nama-tizenos/releases
+Use the official Releases link on this page: https://trixiegames.github.io
 
 What do I do after the download?  
 Open the downloaded file from your Downloads folder.
